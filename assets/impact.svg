@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="Impact: 98.4% names matched, 61% less manual review, under 1 second repeat search, 500+ commits, 400+ LeetCode problems">
+  <title>Impact at a glance</title>
+  <style>
+    .n { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; font-size: 40px; font-weight: 700; }
+    .l { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; font-size: 14px; fill: #A9B1D6; }
+    .s { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; font-size: 11px; fill: #565F89; letter-spacing: 1.5px; }
+    .tile { animation: rise .7s ease-out both; }
+    .t2 { animation-delay: .1s } .t3 { animation-delay: .2s } .t4 { animation-delay: .3s } .t5 { animation-delay: .4s }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  </style>
+
+  <!-- 5 tiles, 216 wide, 15 gap, 30 side margin -->
+  <g class="tile">
+    <rect x="30.5" y="8.5" width="215" height="151" rx="14" fill="#0D1117" stroke="#21262D"/>
+    <rect x="48" y="8.5" width="180" height="3" rx="1.5" fill="#7DCFFF"/>
+    <text x="54" y="44" class="s">LLM PIPELINE</text>
+    <text x="54" y="96" class="n" fill="#7DCFFF">98.4%</text>
+    <text x="54" y="124" class="l">historical names matched</text>
+    <text x="54" y="143" class="l">vs 56.6% by exact match</text>
+  </g>
+  <g class="tile t2">
+    <rect x="261.5" y="8.5" width="215" height="151" rx="14" fill="#0D1117" stroke="#21262D"/>
+    <rect x="279" y="8.5" width="180" height="3" rx="1.5" fill="#7AA2F7"/>
+    <text x="285" y="44" class="s">LLM EVALS</text>
+    <text x="285" y="96" class="n" fill="#7AA2F7">−61%</text>
+    <text x="285" y="124" class="l">manual review needed</text>
+    <text x="285" y="143" class="l">after threshold tuning</text>
+  </g>
+  <g class="tile t3">
+    <rect x="492.5" y="8.5" width="215" height="151" rx="14" fill="#0D1117" stroke="#21262D"/>
+    <rect x="510" y="8.5" width="180" height="3" rx="1.5" fill="#9ECE6A"/>
+    <text x="516" y="44" class="s">PERFORMANCE</text>
+    <text x="516" y="96" class="n" fill="#9ECE6A">&lt;1 s</text>
+    <text x="516" y="124" class="l">repeat search, down from</text>
+    <text x="516" y="143" class="l">~45 s with Redis caching</text>
+  </g>
+  <g class="tile t4">
+    <rect x="723.5" y="8.5" width="215" height="151" rx="14" fill="#0D1117" stroke="#21262D"/>
+    <rect x="741" y="8.5" width="180" height="3" rx="1.5" fill="#BB9AF7"/>
+    <text x="747" y="44" class="s">INDUSTRY</text>
+    <text x="747" y="96" class="n" fill="#BB9AF7">500+</text>
+    <text x="747" y="124" class="l">production commits</text>
+    <text x="747" y="143" class="l">+ pre-placement offer</text>
+  </g>
+  <g class="tile t5">
+    <rect x="954.5" y="8.5" width="215" height="151" rx="14" fill="#0D1117" stroke="#21262D"/>
+    <rect x="972" y="8.5" width="180" height="3" rx="1.5" fill="#E0AF68"/>
+    <text x="978" y="44" class="s">PROBLEM SOLVING</text>
+    <text x="978" y="96" class="n" fill="#E0AF68">400+</text>
+    <text x="978" y="124" class="l">LeetCode problems</text>
+    <text x="978" y="143" class="l">solved in DSA</text>
+  </g>
+</svg>
